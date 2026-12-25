@@ -2133,6 +2133,7 @@ setInterval(()=>{
 (()=>{const set=()=>{const n=document.getElementById('footerNav');if(n&&n.offsetHeight)document.documentElement.style.setProperty('--footer-h',n.offsetHeight+'px');};
 addEventListener('resize',set);addEventListener('click',()=>setTimeout(set,0),true);setInterval(set,1000);})();
 </script>
+<script src="./js/nav.js"></script>
 <script id="firebase-start">
 // Start Firebase after all app scripts (and the Android bridge) are ready.
 initializeFirebaseAuth();

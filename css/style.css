@@ -1159,3 +1159,7 @@ body.mock-exam-fullscreen #tabMockTest #mock-exam > .card:first-child { position
 #tabMockTest #mock-home .mock-start-actions>div:first-child{display:none}
 #tabMockTest #mock-home .mock-start-actions .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0;width:100%;max-width:640px;margin-inline:auto}
 #tabMockTest #mock-home .mock-start-actions button{width:100%;margin:0}
+/* ---- separate Mock Test and Practice pages ---- */
+#tabMockTest #mock-home .mock-start-actions .actions{grid-template-columns:1fr}
+#tabMockTest:not(.practice-page) #mock-home button[onclick="startPractice()"],#tabMockTest.practice-page #mock-home button[onclick="startTest()"]{display:none}
+#footerNav .nav-item{min-width:0;font-size:11px;padding-inline:2px}
