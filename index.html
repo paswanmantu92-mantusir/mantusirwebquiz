@@ -24,6 +24,9 @@
 <link rel="manifest" href="./manifest.webmanifest"/>
 <meta name="theme-color" content="#4f46e5"/>
 <script src="./translator.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 </head>
 <body style="margin: 0; min-height: 100vh; background: linear-gradient(-45deg, #e0f2fe, #f5eaff, #fff1f2, #dcfce7);">
 <div class="screen active" id="loginScreen">
@@ -2129,6 +2132,10 @@ setInterval(()=>{
 <script>
 (()=>{const set=()=>{const n=document.getElementById('footerNav');if(n&&n.offsetHeight)document.documentElement.style.setProperty('--footer-h',n.offsetHeight+'px');};
 addEventListener('resize',set);addEventListener('click',()=>setTimeout(set,0),true);setInterval(set,1000);})();
+</script>
+<script id="firebase-start">
+// Start Firebase after all app scripts (and the Android bridge) are ready.
+initializeFirebaseAuth();
 </script>
 </body>
 </html>
